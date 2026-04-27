@@ -1,5 +1,15 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
+## Setup
+
+1. Copy `.env.example` to `.env.local`:
+   ```bash
+   cp .env.example .env.local
+   ```
+
+2. Add your ElevenLabs API key to `.env.local`:
+   - Get your API key from [ElevenLabs Settings](https://elevenlabs.io/app/settings/api-keys)
+
 ## Getting Started
 
 First, run the development server:
